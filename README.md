@@ -35,4 +35,3 @@ A clean, offline-first Android app by **speedu app lab** to track vehicle fuel f
 
 ---
 Built by **speedu app lab**
-![Uploading home.jpeg…]()
