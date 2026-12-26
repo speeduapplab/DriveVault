@@ -19,7 +19,7 @@ A clean, offline-first Android app by **speedu app lab** to track vehicle fuel f
 - **Localized Vehicle Terminology:** Automatically adapts compliance and registration labels by region or locale—including `(Fahas / MVPI)` & `(Istimara)` for Saudi Arabia/Gulf or Arabic locale, `(PUC / Fitness)` for India, and `(MOT)` for the UK.
 - **Itemized Multi-Service Logging:** Pick multiple services from 31 built-in alphabetical automotive categories (or create your own custom service types) with **Split Costs** auto-sum or **Single Total** entry.
 - **Smart Maintenance Reminders:** Track due intervals by both odometer (`km`/`mi`) and calendar time (days/months) using **Last Done Date + Odometer**, live next-due previews, and automatic smart reminder prompts right after logging periodic services.
-- **Global `dd/MM/yyyy` Date Formatting:** Consistent `dd/MM/yyyy` dates across displays, charts, Material 3 date pickers, CSV exports, and the **Drivvo Web History Importer**.
+- **Global `dd/MM/yyyy` Date Formatting:** Consistent `dd/MM/yyyy` dates across displays, charts, Material 3 date pickers, CSV exports, and external vehicle history imports.
 - **Android Auto Companion:** View vehicle stats and active units directly on your car's head unit (`androidx.car.app`).
 - **Offline Backup & Export:** Versioned JSON backup/restore (backward-compatible with v1 backups) and CSV export—your data stays 100% on your device.
 
